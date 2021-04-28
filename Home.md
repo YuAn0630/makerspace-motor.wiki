@@ -13,13 +13,13 @@ When an electric current starts to creep along a wire (coil), it creates a magne
 
 # APPLICATIONS
 
-fans
-pumps
-turbines
-power tools
-alternators
-compressors
-rolling mills
-ships
-movers
-paper mills.
+* Power tools![power tools](https://github.com/YuAn0630/makerspace-motor/blob/main/dewalt-power-tools.jpg)
+
+
+* Turbines![turbines](https://github.com/YuAn0630/makerspace-motor/blob/main/Wind-turbines-Tehachapi-Calif.jpg)
+
+
+* Ships![ships](https://github.com/YuAn0630/makerspace-motor/blob/main/Amy%20Johnson%20-%20Front%20Quarter_0.jpg)
+
+
+* Paper mills![paper mills](https://github.com/YuAn0630/makerspace-motor/blob/main/Toscotec_syassky.jpg)
