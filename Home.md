@@ -12,3 +12,14 @@ When an electric current starts to creep along a wire (coil), it creates a magne
 
 
 # APPLICATIONS
+
+fans
+pumps
+turbines
+power tools
+alternators
+compressors
+rolling mills
+ships
+movers
+paper mills.
