@@ -20,10 +20,10 @@ When an electric current starts to creep along a wire (coil), it creates a magne
 
 
 
-5. Do not let the motor to run for too long as it will produce large amount of heat( < 90 seconds)
+5. Do not let the motor to run for too long as it will produce large amount of heat. ( < 90 seconds)
 
 
-6. Be careful when taking out the coil out as it may be very hot and cause injury.
+6. Be careful when taking out the coil out as it may be very hot and causes injury.
 
 
 # APPLICATIONS
