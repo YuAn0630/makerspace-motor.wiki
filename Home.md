@@ -7,9 +7,12 @@ When an electric current starts to creep along a wire (coil), it creates a magne
 
 # TIPS
 
-
-
-
+* Stick or glue the permanent magnet on the battery with a tape instead of just placing the permanent magnet on the battery.(double sided tape/ hot glue gun)
+* Glue the safety pin to the terminal of the battery to provide a stable support instead of using rubber band to hold it. Make sure that the glue doesn't block the contact of the safety pin and the terminal of battery to ensure current flow from the terminal of battery to the pin.(hot glue gun)
+* Make sure that the size of the coil is not too big to allow the coil to turn without getting blocked by the magnet.
+* The center of the coil must be align to the center of the magnet to ensure that the motor will works continuously.
+* Do not let the motor to run for too long as it will produce large amount of heat( < 90 seconds)
+* Be careful when taking out the coil out as it may be very hot and cause injury.
 
 # APPLICATIONS
 
