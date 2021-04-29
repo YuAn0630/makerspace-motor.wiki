@@ -7,12 +7,24 @@ When an electric current starts to creep along a wire (coil), it creates a magne
 
 # TIPS
 
-* Stick or glue the permanent magnet on the battery with a tape instead of just placing the permanent magnet on the battery.(double sided tape/ hot glue gun)
-* Glue the safety pin to the terminal of the battery to provide a stable support instead of using rubber band to hold it. Make sure that the glue doesn't block the contact of the safety pin and the terminal of battery to ensure current flow from the terminal of battery to the pin.(hot glue gun)
-* Make sure that the size of the coil is not too big to allow the coil to turn without getting blocked by the magnet.
-* The center of the coil must be align to the center of the magnet to ensure that the motor will works continuously.
-* Do not let the motor to run for too long as it will produce large amount of heat( < 90 seconds)
-* Be careful when taking out the coil out as it may be very hot and cause injury.
+1. Stick or glue the permanent magnet on the battery with a tape instead of just placing the permanent magnet on the battery.(double sided tape/ hot glue gun)![tips 1](https://github.com/YuAn0630/makerspace-motor/blob/main/179418545_156607046391917_3855413425507779954_n.jpg)
+      
+
+2. Glue the safety pin to the terminal of the battery to provide a stable support instead of using rubber band to hold it. Make sure that the glue doesn't block the contact of the safety pin and the terminal of battery to ensure current flow from the terminal of battery to the pin.(hot glue gun)![tips 2](https://github.com/YuAn0630/makerspace-motor/blob/main/178680284_266360261855111_3560366768677095929_n.jpg)
+     
+
+3. Make sure that the size of the coil is not too big to allow the coil to turn without getting blocked by the magnet.![tips 3](https://github.com/YuAn0630/makerspace-motor/blob/main/179176679_2943808495893845_7780382470802488441_n.jpg)
+
+
+4. The center of the coil must be align to the center of the magnet to ensure that the motor will works continuously.![tips 4](https://github.com/YuAn0630/makerspace-motor/blob/main/179108773_285819633182201_6293976793990164713_n.jpg)
+
+
+
+5. Do not let the motor to run for too long as it will produce large amount of heat( < 90 seconds)
+
+
+6. Be careful when taking out the coil out as it may be very hot and cause injury.
+
 
 # APPLICATIONS
 
